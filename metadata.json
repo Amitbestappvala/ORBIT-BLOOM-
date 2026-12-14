@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Bloom",
+  "description": "One-touch neon cosmic arcade game. Master the orbit, reverse direction with a tap, collect glowing energy crystals, and dodge void obstacles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
